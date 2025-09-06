@@ -1,0 +1,7 @@
+node_modules/
+build/
+.DS_Store
+.envnode_modules/
+build/
+.DS_Store
+.env
